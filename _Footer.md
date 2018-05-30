@@ -1,0 +1,1 @@
+为什么一直在安装中，android:authorities="com.example.ApiTest"、STUB_AUTHORITY_NAME = "com.example.ApiTest"这都修改了
