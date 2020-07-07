@@ -46,4 +46,5 @@
 
 >答：DroidPlugin统一使用`com.morgoo.helper.Log`类来打印日志。默认情况下，这个类会判断是否存在/sdcard/360Log/Plugin文件夹，如果存在，则会打印日志，否则不会打印。你也可以修改这个判断逻辑，使其符合你自己的项目逻辑。
 
+13.DroidPlugin当做Module依赖之后,编译通过,但是打包或者运行宿主包(生成apk)报错.错误信息:E:\projects\DroidPluginDemo\app\build\intermediates\transforms\dex\v_version\release\folders\1000\1f\main\classes.dex (拒绝访问。)
 
